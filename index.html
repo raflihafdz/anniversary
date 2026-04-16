@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Website anniversary romantis untuk merayakan kisah cinta kalian."
+    />
+    <title>Our Anniversary 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <header class="hero" id="top">
+      <nav class="nav">
+        <a href="#top" class="logo">R & S</a>
+        <div class="nav-links">
+          <a href="#story">Cerita</a>
+          <a href="#journey">12 Bulan</a>
+          <a href="#reasons">Alasan Aku Cinta Kamu</a>
+          <a href="#letter">Surat</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="subtitle">Happy Anniversary, Sayang 🤍</p>
+        <h1>
+          Bersamamu, tiap hari rasanya seperti
+          <span>jatuh cinta lagi.</span>
+        </h1>
+        <p class="description">
+          Sejak <strong id="anniversary-date">17 April 2025</strong>, kita sudah
+          berjalan sejauh ini dengan tawa, cerita, dan cinta yang terus tumbuh.
+        </p>
+
+        <div class="counter" aria-live="polite">
+          <div class="counter-item">
+            <h3 id="days">0</h3>
+            <p>Hari</p>
+          </div>
+          <div class="counter-item">
+            <h3 id="hours">0</h3>
+            <p>Jam</p>
+          </div>
+          <div class="counter-item">
+            <h3 id="minutes">0</h3>
+            <p>Menit</p>
+          </div>
+          <div class="counter-item">
+            <h3 id="seconds">0</h3>
+            <p>Detik</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="surpriseBtn">Klik Kejutan 💌</button>
+          <button class="btn btn-secondary" id="heartBtn">Tabur Cinta ✨</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="story">
+        <h2>Jejak Cerita Kita</h2>
+        <p class="section-intro">
+          Setiap momen bersamamu adalah halaman favorit di hidupku.
+        </p>
+        <div class="timeline">
+          <article class="card reveal">
+            <h3>💫 Pertemuan Pertama</h3>
+            <p>
+              Hari di mana semuanya dimulai. Tatapanmu bikin dunia terasa lebih
+              tenang dan hangat.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>🌸 Kencan Pertama</h3>
+            <p>
+              Dari obrolan sederhana sampai tawa tanpa jeda, aku tahu aku mau
+              punya banyak hari sepertinya denganmu.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>🫶 Hari Ini</h3>
+            <p>
+              Kita mungkin nggak sempurna, tapi kita selalu memilih satu sama lain,
+              lagi dan lagi.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section journey-section" id="journey">
+        <h2>12 Bulan Perjalanan Kita 📸</h2>
+        <p class="section-intro">
+          Dua belas frame kecil, satu cinta yang makin besar tiap bulan.
+        </p>
+
+        <div class="memory-stage reveal">
+          <button class="memory-nav memory-prev" id="memoryPrev" aria-label="Foto sebelumnya">
+            ❮
+          </button>
+
+          <figure class="memory-featured">
+            <img id="memoryMainImage" src="1.jpg" alt="Kenangan bulan 1" />
+            <figcaption>
+              <span id="memoryMonthLabel">Bulan 1</span>
+              <p id="memoryCaption">Awal perjalanan kita dimulai di sini ✨</p>
+            </figcaption>
+          </figure>
+
+          <button class="memory-nav memory-next" id="memoryNext" aria-label="Foto berikutnya">
+            ❯
+          </button>
+        </div>
+
+        <div class="memory-dots" id="memoryDots" aria-label="Pilih bulan"></div>
+
+        <div class="memory-strip reveal" id="memoryStrip">
+          <button class="memory-thumb active" data-index="0" aria-label="Buka foto bulan 1">
+            <img src="1.jpg" alt="Thumbnail bulan 1" loading="lazy" />
+            <span>Bulan 1</span>
+          </button>
+          <button class="memory-thumb" data-index="1" aria-label="Buka foto bulan 2">
+            <img src="2.jpg" alt="Thumbnail bulan 2" loading="lazy" />
+            <span>Bulan 2</span>
+          </button>
+          <button class="memory-thumb" data-index="2" aria-label="Buka foto bulan 3">
+            <img src="3.jpg" alt="Thumbnail bulan 3" loading="lazy" />
+            <span>Bulan 3</span>
+          </button>
+          <button class="memory-thumb" data-index="3" aria-label="Buka foto bulan 4">
+            <img src="4.jpg" alt="Thumbnail bulan 4" loading="lazy" />
+            <span>Bulan 4</span>
+          </button>
+          <button class="memory-thumb" data-index="4" aria-label="Buka foto bulan 5">
+            <img src="5.jpg" alt="Thumbnail bulan 5" loading="lazy" />
+            <span>Bulan 5</span>
+          </button>
+          <button class="memory-thumb" data-index="5" aria-label="Buka foto bulan 6">
+            <img src="6.jpg" alt="Thumbnail bulan 6" loading="lazy" />
+            <span>Bulan 6</span>
+          </button>
+          <button class="memory-thumb" data-index="6" aria-label="Buka foto bulan 7">
+            <img src="7.jpg" alt="Thumbnail bulan 7" loading="lazy" />
+            <span>Bulan 7</span>
+          </button>
+          <button class="memory-thumb" data-index="7" aria-label="Buka foto bulan 8">
+            <img src="8.jpg" alt="Thumbnail bulan 8" loading="lazy" />
+            <span>Bulan 8</span>
+          </button>
+          <button class="memory-thumb" data-index="8" aria-label="Buka foto bulan 9">
+            <img src="9.jpg" alt="Thumbnail bulan 9" loading="lazy" />
+            <span>Bulan 9</span>
+          </button>
+          <button class="memory-thumb" data-index="9" aria-label="Buka foto bulan 10">
+            <img src="10.jpg" alt="Thumbnail bulan 10" loading="lazy" />
+            <span>Bulan 10</span>
+          </button>
+          <button class="memory-thumb" data-index="10" aria-label="Buka foto bulan 11">
+            <img src="11.jpg" alt="Thumbnail bulan 11" loading="lazy" />
+            <span>Bulan 11</span>
+          </button>
+          <button class="memory-thumb" data-index="11" aria-label="Buka foto bulan 12">
+            <img src="12.jpg" alt="Thumbnail bulan 12" loading="lazy" />
+            <span>Bulan 12</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section" id="reasons">
+        <h2>1000 Alasan, 1 Jawaban: Kamu</h2>
+        <div class="reasons-grid">
+          <div class="reason reveal">Kamu rumah paling nyaman buat pulang.</div>
+          <div class="reason reveal">Kamu selalu bikin aku merasa cukup.</div>
+          <div class="reason reveal">Senyummu adalah mood booster terbaik.</div>
+          <div class="reason reveal">Kamu mendengarkan, bukan sekadar mendengar.</div>
+          <div class="reason reveal">Bersamamu, hal kecil jadi spesial.</div>
+          <div class="reason reveal">Karena kamu, aku jadi versi terbaikku.</div>
+        </div>
+      </section>
+
+      <section class="section" id="letter">
+        <h2>Untukmu, Cintaku</h2>
+        <div class="letter-box reveal">
+          <p id="typed-letter"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Dibuat dengan cinta, untuk cinta. <span>Happy Anniversary, My Love 💗</span>
+      </p>
+    </footer>
+
+    <dialog id="surpriseDialog">
+      <div class="dialog-content">
+        <h3>Untuk Kamu 🤍</h3>
+        <p>
+          Kalau semesta memberiku satu pilihan untuk mengulang hidup, aku tetap
+          akan memilih jalan yang menuntunku ke kamu.
+        </p>
+        <button id="closeDialog" class="btn btn-primary">Peluk Virtual 🤗</button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
